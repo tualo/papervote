@@ -2,7 +2,7 @@ DELIMITER ;
 
 LOCK TABLES `ds` WRITE;
 INSERT INTO `ds` (`table_name`, `title`, `reorderfield`, `use_history`, `searchfield`, `displayfield`, `sortfield`, `searchany`, `hint`, `overview_tpl`, `sync_table`, `writetable`, `globalsearch`, `listselectionmodel`, `sync_view`, `syncable`, `cssstyle`, `read_table`, `existsreal`, `class_name`, `special_add_panel`, `read_filter`, `listxtypeprefix`, `phpexporter`, `phpexporterfilename`, `combined`, `allowForm`, `alternativeformxtype`, `character_set_name`, `default_pagesize`, `listviewbaseclass`, `showactionbtn`) 
-VALUES ('view_stimmenanzahl_ranking_los_monitor_list_gruppen','Ranking-Monitor-Liste-Gruppen','',0,'stimmzettelgruppen_name','stimmzettelgruppen_name','id',1,'','','','',0,'tualomultirowmodel','',0,'','',1,'Wahlsystem','','','listview','XlsxWriter','{GUID}',0,0,'','',100,'Tualo.DataSets.ListView',1)
+VALUES ('view_stimmenanzahl_ranking_los_monitor_list_gruppen','Ranking-Monitor-Liste-Gruppen','',0,'stimmzettelgruppen_name','stimmzettelgruppen_name','id',1,'','','','',0,'tualomultirowmodel','',0,'','',1,'Wahlsystem','','','listview','XlsxWriter','{GUID}',0,1,'','',100,'Tualo.DataSets.ListView',1)
 ON DUPLICATE KEY UPDATE
                     `title`=VALUES(`title`),
                     `reorderfield`=VALUES(`reorderfield`),

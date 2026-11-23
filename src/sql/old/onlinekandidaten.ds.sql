@@ -2,7 +2,7 @@ DELIMITER ;
 
 
 LOCK TABLES `ds` WRITE;
-INSERT INTO `ds` (`table_name`, `title`, `reorderfield`, `use_history`, `searchfield`, `displayfield`, `sortfield`, `searchany`, `hint`, `overview_tpl`, `sync_table`, `writetable`, `globalsearch`, `listselectionmodel`, `sync_view`, `syncable`, `cssstyle`, `alternativeformxtype`, `read_table`, `class_name`, `special_add_panel`, `existsreal`, `character_set_name`, `read_filter`, `listxtypeprefix`, `phpexporter`, `phpexporterfilename`, `combined`, `default_pagesize`, `allowForm`, `listviewbaseclass`, `showactionbtn`, `modelbaseclass`) VALUES ('onlinekandidaten','Kandidatenstimmen: Online','',0,'name','name','name',1,'','','','',0,'rowmodel','',0,'','','','Wahlsystem','',1,'','','','XlsxWriter','onlinekandidaten-{DATE}',0,1000,0,'Tualo.DataSets.ListView',1,'Tualo.DataSets.model.Basic')
+INSERT INTO `ds` (`table_name`, `title`, `reorderfield`, `use_history`, `searchfield`, `displayfield`, `sortfield`, `searchany`, `hint`, `overview_tpl`, `sync_table`, `writetable`, `globalsearch`, `listselectionmodel`, `sync_view`, `syncable`, `cssstyle`, `alternativeformxtype`, `read_table`, `class_name`, `special_add_panel`, `existsreal`, `character_set_name`, `read_filter`, `listxtypeprefix`, `phpexporter`, `phpexporterfilename`, `combined`, `default_pagesize`, `allowForm`, `listviewbaseclass`, `showactionbtn`, `modelbaseclass`) VALUES ('onlinekandidaten','Kandidatenstimmen: Online','',0,'name','name','name',1,'','','','',0,'rowmodel','',0,'','','','Wahlsystem','',1,'','','','XlsxWriter','onlinekandidaten-{DATE}',0,1000,1,'Tualo.DataSets.ListView',1,'Tualo.DataSets.model.Basic')
 
 ON DUPLICATE KEY UPDATE
                     `title`=VALUES(`title`),
