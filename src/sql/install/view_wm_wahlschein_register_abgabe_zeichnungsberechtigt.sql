@@ -51,6 +51,13 @@ call fill_ds('view_wm_wahlschein_register_abgabe_zeichnungsberechtigt_single');
 call fill_ds_column('view_wm_wahlschein_register_abgabe_zeichnungsberechtigt_single');
 
 
+UPDATE ds_column 
+set is_primary = 1
+where 
+    table_name = 'view_wm_wahlschein_register_abgabe_zeichnungsberechtigt_single' 
+    and column_name='id';
+
+
 create or replace view view_wm_wahlschein_register_abgabe_zeichnungsberechtigt as
 select 
     w.id,
@@ -65,3 +72,8 @@ group by w.id;
 
 call fill_ds('view_wm_wahlschein_register_abgabe_zeichnungsberechtigt');
 call fill_ds_column('view_wm_wahlschein_register_abgabe_zeichnungsberechtigt');
+UPDATE ds_column 
+set is_primary = 1
+where 
+    table_name = 'view_wm_wahlschein_register_abgabe_zeichnungsberechtigt' 
+    and column_name='id';

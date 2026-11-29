@@ -113,6 +113,7 @@ class InstallDDL extends CommandLineInstallSQL  implements ICommandline
         'install/proc/getBallotPaper'              => 'setup getBallotpaper',
 
         'install/proc/proc_clone_vm_data'              => 'setup proc_clone_vm_data',
+        'install/view/view_protokoll_online_erwartet' => 'setup view_protokoll_online_erwartet',
 
 
     ];
@@ -275,7 +276,6 @@ class InstallDDLX implements ICommandline{
 
             'wm_auswertungen'=> 'setup wm_auswertungen',
             'wm_auswertungen.ds'=> 'setup wm_auswertungen.ds',
-            'view_protokoll_online_erwartet'=> 'setup view_protokoll_online_erwartet',
             'dashboard'=> 'setup dashboard',
 
             'kandidaten_stimmenanzahl_liste_szg'=>'setup kandidaten_stimmenanzahl_liste_szg',

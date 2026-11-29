@@ -33,6 +33,7 @@ class InstallDS extends CommandLineInstallSQL  implements ICommandline
 
         'install/ds/onlinekandidaten.ds'                             => 'setup onlinekandidaten.ds',
         'install/ds/onlinestimmzettel.ds'                            => 'setup onlinestimmzettel.ds',
+        'install/ds/view_protokoll_online_erwartet.ds'    => 'setup view_protokoll_online_erwartet.ds',
 
 
 
