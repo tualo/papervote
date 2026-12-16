@@ -51,10 +51,16 @@ class Tan extends \Tualo\Office\Basic\RouteWrapper
 
                 if ($wahlschein['abgabetyp'] == 2) throw new Exception("Der Wahlschein kann nicht entsperrt werden, da Online gewählt wurde.");
 
-                $wahlschein['wahlscheinstatus'] = '-1';
-                $wahlschein['abgabetyp'] = '0';
+                $updateDS = [];
+                $updateDS['wahlscheinstatus'] = '-1';
+                $updateDS['abgabetyp'] = '0';
+                $updateDS['id'] = $wahlschein['id'];
 
-                $wahlscheintable->update($wahlschein);
+
+
+
+
+                $wahlscheintable->update($updateDS);
 
                 App::result('success', true);
             } catch (Exception $e) {
