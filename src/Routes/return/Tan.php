@@ -51,6 +51,8 @@ class Tan extends \Tualo\Office\Basic\RouteWrapper
 
                 if ($wahlschein['abgabetyp'] == 2) throw new Exception("Der Wahlschein kann nicht entsperrt werden, da Online gewählt wurde.");
 
+                // Update the status and submission type of the ballot
+                // ToDo: Reset Password if applicable maybe optional in system settings
                 $updateDS = [];
                 $updateDS['wahlscheinstatus'] = '-1';
                 $updateDS['abgabetyp'] = '0';
